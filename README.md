@@ -15,36 +15,12 @@ I'm **Amaan Syed**, a Computer Science and Engineering student passionate about 
 - Focused on improving programming and problem-solving skills.
 - Always exploring new technologies and building projects.
 
-## Technical Skills
-
-**Web Development**
-- HTML5
-- CSS3
-- JavaScript
-- Tailwind CSS
-
-**Programming**
-- Python
-
-**Tools & Technologies**
-- Git
-- GitHub
-- Visual Studio Code
-- npm
-
-## Currently Learning
-
-- MERN Stack Development
-- Data Structures and Algorithms
-- Advanced JavaScript
-- Backend Development
-- Database Management
 
 ## Education
 
 **Computer Science and Engineering**
 
-Currently pursuing my education in Computer Science and Engineering, building a foundation in programming, software development, and computer science fundamentals.
+Currently passout my education in Computer Science and Engineering, building a foundation in programming, software development, and computer science fundamentals.
 
 ## Featured Project
 
