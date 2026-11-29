@@ -37,4 +37,5 @@ This changelog helps track the development progress, improvements, and modificat
 **Maintained by:** Amaan Syed
 
 **Repository:** [Portfilio](https://github.com/as-amaan-109/Portfilio)
+
 **Preview:** [Amaan Syed](https://amaansyed.com)
