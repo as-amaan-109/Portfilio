@@ -70,17 +70,7 @@ My personal portfolio website showcases my profile, technical skills, projects, 
 
 ## Portfolio Preview
 
-Portfolio screenshots and design mockups are available in the [Mockups](./Mockups/) directory.
-
-*A selected website screenshot can be added here after confirming its filename.*
-
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=as-amaan-109&show_icons=true&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=as-amaan-109&layout=compact&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=as-amaan-109&hide_border=true)
+[Amaan Syed](https://amaansyed.com)
 
 ## Resume
 
